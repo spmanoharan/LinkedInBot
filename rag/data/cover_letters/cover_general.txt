@@ -1,0 +1,14 @@
+TEMPLATE: General Software Engineer Cover Letter
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Software Engineer position at [Company]. As a versatile full-stack engineer with a strong foundation in multiple technologies and a proven track record of delivering quality software solutions, I am confident in my ability to contribute to your team.
+
+Throughout my career, I have successfully managed projects across the entire development lifecycle, from requirements gathering to deployment. My ability to quickly learn new technologies and adapt to different technical stacks has enabled me to stay at the forefront of software development practices.
+
+I am particularly drawn to [Company]'s mission and culture of innovation. I am eager to leverage my skills and experience to drive meaningful impact.
+
+Thank you for the opportunity to apply. I look forward to discussing how I can contribute to your success.
+
+Best regards,
+[Your Name]

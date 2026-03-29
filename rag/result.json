@@ -1,0 +1,34 @@
+{
+  "job": {
+    "title": "<job title>",
+    "company": "<company name>",
+    "required_skills": [
+      "required_skill1",
+      "required_skill2"
+    ],
+    "preferred_skills": [
+      "preferred_skill1",
+      "preferred_skill2"
+    ],
+    "experience_required": "0-2 years",
+    "tools": [
+      "tool1",
+      "tool2"
+    ],
+    "keywords": [
+      "keyword1",
+      "keyword2"
+    ],
+    "responsibilities": [
+      "responsibility1",
+      "responsibility2"
+    ]
+  },
+  "tailored_resume": "",
+  "cover_letter": "<final cover letter text \u2014 250 to 400 words>",
+  "keyword_coverage": [],
+  "missing_keywords": [],
+  "ats_match_percentage": 0.0,
+  "validation": {},
+  "status": "dry_run"
+}

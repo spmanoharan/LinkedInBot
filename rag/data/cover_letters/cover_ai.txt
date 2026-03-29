@@ -1,0 +1,14 @@
+TEMPLATE: AI/ML Engineer Cover Letter
+
+Dear Hiring Manager,
+
+I am writing to express my strong interest in the AI/ML Engineer position at [Company]. With my extensive experience in Retrieval-Augmented Generation, Large Language Models, and LangChain, I am confident in my ability to contribute significantly to your team.
+
+In my current role, I have successfully developed and deployed RAG pipelines that improved information retrieval efficiency by [X%]. My expertise in implementing sophisticated AI solutions using GPT-4 and other advanced models aligns perfectly with your team's objectives.
+
+What particularly excites me about this opportunity is [Company Name]'s commitment to leveraging cutting-edge AI technologies. I am eager to bring my technical skills and passion for AI innovation to your organization.
+
+Thank you for considering my application. I look forward to discussing how I can contribute to your success.
+
+Best regards,
+[Your Name]

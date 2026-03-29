@@ -1,0 +1,2 @@
+{"timestamp": "2026-03-29T05:32:09.246374", "job_title": "<job title>", "company": "<company name>", "status": "dry_run"}
+{"timestamp": "2026-03-29T06:13:06.703482", "job_title": "Triage Engineer", "company": "Company Name", "url": "", "status": "skipped", "ats_match_pct": 0.0, "retrieval_score": 0.75, "validation": "PASS", "keyword_coverage": [], "missing_keywords": []}

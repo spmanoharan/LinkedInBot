@@ -1,0 +1,14 @@
+TEMPLATE: Backend Engineer Cover Letter
+
+Dear Hiring Manager,
+
+I am excited to apply for the Backend Engineer position at [Company]. With [X] years of experience in building scalable microservices architectures and distributed systems, I am confident I can make meaningful contributions to your engineering team.
+
+Throughout my career, I have designed and implemented robust backend solutions that serve millions of users. My proficiency in Python, Node.js, and cloud technologies (AWS, Kubernetes) has enabled me to architect systems that are both performant and maintainable.
+
+Your company's reputation for technical excellence and innovation resonates strongly with my professional values. I would welcome the opportunity to discuss how my experience in building reliable, scalable systems can benefit your organization.
+
+Thank you for your consideration.
+
+Best regards,
+[Your Name]

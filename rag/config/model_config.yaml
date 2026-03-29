@@ -1,0 +1,40 @@
+# # ─────────────────────────────────────────────────────────────────
+# # Embedding Model  (runs locally — FREE, no API key needed)
+# # ─────────────────────────────────────────────────────────────────
+# embedding_model: BAAI/bge-large-en-v1.5   # best free embedding model
+# embedding_dimension: 1024
+# embedding_device: cpu                      # change to "cuda" if GPU available
+# embedding_normalize: true                  # required for cosine via IndexFlatIP
+
+# # ─────────────────────────────────────────────────────────────────
+# # LLM  — FREE options (pick one, others are commented out)
+# # ─────────────────────────────────────────────────────────────────
+
+# # Option A: HuggingFace Inference API (free tier — needs HF_TOKEN)
+# llm_provider: huggingface_api
+# llm_model: mistralai/Mistral-7B-Instruct-v0.3
+
+# # Option B: Local GGUF via llama-cpp-python (fully offline)
+# # llm_provider: llamacpp
+# # llm_model: models/mistral-7b-instruct-v0.2.Q4_K_M.gguf
+
+# # Option C: Ollama local server (ollama run mistral)
+# # llm_provider: ollama
+# # llm_model: mistral
+
+# ── Embedding (HuggingFace, free & local) ─────────────────────────────────
+# Runs entirely on your machine — no API key needed
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+embedding_dimension: 384
+
+# ── LLM (HuggingFace Inference API) ───────────────────────────────────────
+# Free tier available at huggingface.co — requires HF_API_TOKEN in .env
+# llm_model: mistralai/Mistral-7B-Instruct-v0.3
+llm_model: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+temperature: 0.2
+max_tokens: 512
+
+# ── Alternative LLM options (swap llm_model value above) ──────────────────
+# meta-llama/Meta-Llama-3-8B-Instruct   (requires HF access approval)
+# HuggingFaceH4/zephyr-7b-beta          (no approval needed, good quality)
+# tiiuae/falcon-7b-instruct             (lightweight option)

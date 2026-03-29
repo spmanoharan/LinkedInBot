@@ -1,0 +1,9 @@
+# Ignore env stuff inside rag/
+rag/venv/
+rag/.venv/
+rag/env/
+rag/.env
+
+rag/*.env
+rag/.env.*
+rag/**/*.env

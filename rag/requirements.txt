@@ -1,0 +1,36 @@
+# Core: LangChain + LangGraph
+langchain==1.0.3
+langgraph==1.0.4
+
+# Community + HF helpers
+langchain-community        # FAISS, loaders, etc.
+langchain-huggingface      # HF embeddings / LLM wrappers
+langchain-text-splitters   # chunking
+
+# Hugging Face + PyTorch (free models)
+transformers
+sentence-transformers
+huggingface-hub
+torch
+
+# Vector store
+faiss-cpu
+
+# Documents
+pypdf
+unstructured
+
+# Config
+pyyaml
+python-dotenv
+
+# Automation (LinkedIn Easy Apply)
+playwright
+selenium
+webdriver-manager
+
+# PDF export
+fpdf2
+
+# Observability
+langsmith
